@@ -1,0 +1,12 @@
+/* We can reuse the grid styles from Goals */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}

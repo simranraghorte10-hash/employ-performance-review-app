@@ -1,0 +1,11 @@
+.pips-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .pips-grid {
+    grid-template-columns: 1fr;
+  }
+}
